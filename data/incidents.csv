@@ -1,0 +1,3 @@
+id,location,severity,arrival_minute
+I001,L005,moderate,0
+I002,L003,critical,2
